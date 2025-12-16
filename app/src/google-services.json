@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "220398014091",
+    "project_id": "noiseauthapp",
+    "storage_bucket": "noiseauthapp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:220398014091:android:0451d14dc06e119df3ce8e",
+        "android_client_info": {
+          "package_name": "com.example.noiseauthapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD2i93jV545ox4bbcOVQy9CvYipf8gdDoI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
